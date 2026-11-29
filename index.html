@@ -4,117 +4,379 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>May'on Films | Your Perspective. Your Story.</title>
+  <title>MAY'ON FILMS | Your Perspective. Your Story.</title>
+  <meta name="description" content="Discover cameras inspired by Philippine nature, culture and creativity.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
 
-  <header>
-    <a href="index.html" class="logo">MAY'ON <span>FILMS</span></a>
+<header class="navbar">
+  <a href="#home" class="logo">MAY'ON <span>FILMS</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  <nav id="mainNav">
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#customize">Customize</a>
+    <a href="#explore">Explore</a>
+    <a href="#about">Our Story</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="cart-button" onclick="showSection('cart')">
+    Cart <span id="cartCount">0</span>
+  </button>
+</header>
 
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="shop.html">Shop</a>
-      <a href="customize.html">Customize</a>
-      <a href="explore.html">Explore</a>
-      <a href="about.html">Our Story</a>
-    </nav>
+<main>
 
-    <a href="cart.html" class="cart">Cart ↗</a>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-content">
-        <p class="eyebrow">INSPIRED BY THE PHILIPPINES</p>
-        <h1>Your Perspective.<br><em>Your Story.</em></h1>
-        <p>
-          Discover cameras, explore creativity, and capture the world
-          through your own lens.
-        </p>
-        <a href="shop.html" class="button">Explore Cameras ↗</a>
+<!-- HOME -->
+<section id="home" class="page-section">
+  <div class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">INSPIRED BY THE PHILIPPINES</p>
+      <h1>Your Perspective.<br><em>Your Story.</em></h1>
+      <p>Discover cameras, explore creativity, and capture the world through your own lens.</p>
+      <div class="hero-actions">
+        <a href="#shop" class="button button-light">Explore Cameras ↗</a>
+        <a href="#about" class="hero-link">Discover Our Story</a>
       </div>
-      <p class="hero-caption">MADE FOR YOUR MOMENTS · MAY'ON FILMS</p>
-    </section>
+    </div>
+    <div class="hero-decoration">
+      <div class="hero-camera">📷</div>
+      <span>MADE FOR YOUR MOMENTS</span>
+    </div>
+  </div>
 
-    <section class="intro">
-      <p class="eyebrow">MORE THAN JUST A CAMERA</p>
-      <h2>Every camera has a story.<br>Make yours <em>different.</em></h2>
-      <p>
-        Inspired by the beauty of the Philippines, May'on Films brings
-        together photography, art, and culture. Find a camera that
-        matches your style, or create one that is completely your own.
-      </p>
-    </section>
+  <section class="intro section-padding">
+    <p class="eyebrow">MORE THAN JUST A CAMERA</p>
+    <h2>Every camera has a story.<br>Make yours <em>different.</em></h2>
+    <p>Inspired by the beauty of the Philippines, May'on Films brings together photography, art, and culture. Find a camera that matches your style, or create one that is completely your own.</p>
+  </section>
 
-    <section class="collections">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">FIND YOUR INSPIRATION</p>
-          <h2>Explore our collections</h2>
-        </div>
-        <a href="shop.html">View all cameras ↗</a>
+  <section class="section-padding">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">FIND YOUR INSPIRATION</p>
+        <h2>Explore our collections</h2>
       </div>
+      <a href="#shop" class="text-link">View all cameras ↗</a>
+    </div>
 
-      <div class="collection-grid">
-        <a href="shop.html?collection=mayon" class="collection-card">
-          <div class="collection-image mayon-image"></div>
-          <h3>Mayon Collection</h3>
-          <p>Shaped by the perfect cone</p>
-          <span>Shop now ↗</span>
-        </a>
+    <div class="collection-grid">
+      <a href="#shop" class="collection-card" data-collection="Mayon">
+        <div class="collection-image mayon-image"><span>01</span><b>🌋</b></div>
+        <h3>Mayon Collection</h3>
+        <p>Shaped by the perfect cone</p>
+        <span class="shop-label">Shop now ↗</span>
+      </a>
+      <a href="#shop" class="collection-card" data-collection="Nature">
+        <div class="collection-image nature-image"><span>02</span><b>🌿</b></div>
+        <h3>Nature Collection</h3>
+        <p>Leaves, flowers & lagoons</p>
+        <span class="shop-label">Shop now ↗</span>
+      </a>
+      <a href="#shop" class="collection-card" data-collection="Heritage">
+        <div class="collection-image heritage-image"><span>03</span><b>✺</b></div>
+        <h3>Heritage Collection</h3>
+        <p>Woven Filipino craft</p>
+        <span class="shop-label">Shop now ↗</span>
+      </a>
+      <a href="#shop" class="collection-card" data-collection="Classic">
+        <div class="collection-image classic-image"><span>04</span><b>◉</b></div>
+        <h3>Classic Collection</h3>
+        <p>Timeless essentials</p>
+        <span class="shop-label">Shop now ↗</span>
+      </a>
+    </div>
+  </section>
 
-        <a href="shop.html?collection=nature" class="collection-card">
-          <div class="collection-image nature-image"></div>
-          <h3>Nature Collection</h3>
-          <p>Leaves, flowers & lagoons</p>
-          <span>Shop now ↗</span>
-        </a>
-
-        <a href="shop.html?collection=heritage" class="collection-card">
-          <div class="collection-image heritage-image"></div>
-          <h3>Heritage Collection</h3>
-          <p>Woven Filipino craft</p>
-          <span>Shop now ↗</span>
-        </a>
-
-        <a href="shop.html?collection=classic" class="collection-card">
-          <div class="collection-image classic-image"></div>
-          <h3>Classic Collection</h3>
-          <p>Timeless essentials</p>
-          <span>Shop now ↗</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="custom-section">
+  <section class="feature-banner">
+    <div>
       <p class="eyebrow">MADE TO BE YOURS</p>
       <h2>Not just a camera.<br>A piece of <em>you.</em></h2>
-      <p>
-        Choose your camera, pick your favorite color, and explore
-        hand-painted designs inspired by art and nature.
-      </p>
-      <a href="customize.html" class="button">Create Your Camera ↗</a>
-    </section>
-
-    <section class="brand-message">
-      <p class="eyebrow">THE MAY'ON FILMS PROMISE</p>
-      <h2>Creativity should be <em>accessible.</em></h2>
-      <p>Capture more without spending more.</p>
-      <a href="shop.html" class="button">Find Your Camera ↗</a>
-    </section>
-  </main>
-
-  <footer>
-    <a href="index.html" class="logo">MAY'ON <span>FILMS</span></a>
-    <p>Your Perspective. Your Story.</p>
-    <div>
-      <a href="shop.html">Shop</a>
-      <a href="about.html">Our Story</a>
-      <a href="contact.html">Contact</a>
+      <p>Choose your camera, pick your favorite color, and explore hand-painted designs inspired by art and nature.</p>
+      <a href="#customize" class="button button-light">Create Your Camera ↗</a>
     </div>
-    <small>© 2026 May'on Films. Inspired by the Philippines.</small>
-  </footer>
+  </section>
+
+  <section class="brand-message section-padding">
+    <p class="eyebrow">THE MAY'ON FILMS PROMISE</p>
+    <h2>Creativity should be <em>accessible.</em></h2>
+    <p>Capture more without spending more.</p>
+    <a href="#shop" class="button button-dark">Find Your Camera ↗</a>
+  </section>
+</section>
+
+<!-- SHOP -->
+<section id="shop" class="page-section hidden-section">
+  <div class="page-heading">
+    <p class="eyebrow">FIND YOUR PERFECT CAMERA</p>
+    <h1>Explore the <em>collection.</em></h1>
+    <p>From everyday moments to creative projects, find a camera that fits your story.</p>
+  </div>
+
+  <div class="shop-tools">
+    <input id="searchInput" type="search" placeholder="Search cameras...">
+    <select id="collectionFilter">
+      <option value="All">All collections</option>
+      <option value="Mayon">Mayon</option>
+      <option value="Nature">Nature</option>
+      <option value="Heritage">Heritage</option>
+      <option value="Classic">Classic</option>
+    </select>
+    <select id="typeFilter">
+      <option value="All">All camera types</option>
+      <option value="Digital Compact">Digital Compact</option>
+      <option value="Instant">Instant</option>
+      <option value="Film">Film</option>
+      <option value="Vlogging">Vlogging</option>
+      <option value="Mirrorless">Mirrorless</option>
+    </select>
+    <select id="sortFilter">
+      <option value="featured">Featured</option>
+      <option value="low">Price: Low to High</option>
+      <option value="high">Price: High to Low</option>
+    </select>
+  </div>
+
+  <p class="result-count" id="resultCount"></p>
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<!-- PRODUCT DETAILS -->
+<section id="product" class="page-section hidden-section">
+  <div class="product-detail" id="productDetail">
+    <p>Select a camera from the shop to see its details.</p>
+  </div>
+</section>
+
+<!-- CUSTOMIZE -->
+<section id="customize" class="page-section hidden-section">
+  <div class="page-heading">
+    <p class="eyebrow">MAKE IT YOUR OWN</p>
+    <h1>Your camera, <em>your creativity.</em></h1>
+    <p>Choose a camera, finish, color, and artwork style.</p>
+  </div>
+
+  <div class="customizer">
+    <div class="custom-preview">
+      <div class="preview-camera" id="previewCamera">
+        <span>◉</span>
+        <small>MAY'ON</small>
+      </div>
+      <p id="previewDescription">Your camera preview</p>
+    </div>
+
+    <div class="custom-options">
+      <label for="customModel">Choose a camera</label>
+      <select id="customModel">
+        <option value="May'on Mini">May'on Mini - AED 249</option>
+        <option value="May'on Classic">May'on Classic - AED 399</option>
+        <option value="May'on Travel">May'on Travel - AED 599</option>
+        <option value="May'on Creator">May'on Creator - AED 899</option>
+        <option value="May'on Pro">May'on Pro - AED 1,499</option>
+      </select>
+
+      <label for="customColor">Choose a color</label>
+      <select id="customColor">
+        <option>Forest Green</option>
+        <option>Olive</option>
+        <option>Sage</option>
+        <option>Cream</option>
+        <option>Beige</option>
+        <option>Black</option>
+        <option>White</option>
+        <option>Silver</option>
+        <option>Brown</option>
+        <option>Burgundy</option>
+        <option>Dusty Pink</option>
+        <option>Lavender</option>
+        <option>Sky Blue</option>
+        <option>Navy</option>
+        <option>Terracotta</option>
+      </select>
+
+      <label for="customFinish">Choose a finish</label>
+      <select id="customFinish">
+        <option value="Original">Original / Non-painted - Free</option>
+        <option value="Simple hand-painted">Simple hand-painted - AED 40</option>
+        <option value="Detailed hand-painted">Detailed hand-painted - AED 80</option>
+        <option value="Custom artwork">Special custom artwork - AED 120</option>
+      </select>
+
+      <label for="customArtwork">Artwork inspiration</label>
+      <select id="customArtwork">
+        <option>None / Original finish</option>
+        <option>Mayon Volcano landscape</option>
+        <option>Tropical flowers</option>
+        <option>Philippine botanical art</option>
+        <option>Ocean and coastal scenery</option>
+        <option>Filipino-inspired patterns</option>
+        <option>My own custom idea</option>
+      </select>
+
+      <p class="custom-price">Estimated total: <strong id="customPrice">AED 249</strong></p>
+      <button class="button button-dark" id="addCustom">Add customized camera to cart</button>
+      <p class="small-note">Painted designs are customization concepts. Final artwork details would be confirmed with the customer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CART -->
+<section id="cart" class="page-section hidden-section">
+  <div class="page-heading">
+    <p class="eyebrow">YOUR SELECTED CAMERAS</p>
+    <h1>Your <em>shopping cart.</em></h1>
+  </div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-summary" id="cartSummary">
+    <p>Subtotal: <strong id="cartSubtotal">AED 0</strong></p>
+    <button class="button button-dark" onclick="showSection('checkout')">Continue to checkout ↗</button>
+    <a href="#shop" class="text-link">Continue shopping</a>
+  </div>
+</section>
+
+<!-- CHECKOUT DEMO -->
+<section id="checkout" class="page-section hidden-section">
+  <div class="page-heading">
+    <p class="eyebrow">ALMOST YOURS</p>
+    <h1>Checkout <em>demo.</em></h1>
+    <p>This is a school-project demonstration. No real payment will be collected.</p>
+  </div>
+  <form id="checkoutForm" class="contact-form">
+    <label for="customerName">Full name</label>
+    <input id="customerName" required placeholder="Your name">
+    <label for="customerEmail">Email address</label>
+    <input id="customerEmail" type="email" required placeholder="you@example.com">
+    <label for="customerAddress">Delivery address</label>
+    <textarea id="customerAddress" required placeholder="Your delivery address"></textarea>
+    <label for="customerPhone">Contact number</label>
+    <input id="customerPhone" type="tel" required placeholder="Contact number">
+    <label for="paymentMethod">Demo payment method</label>
+    <select id="paymentMethod">
+      <option>Cash on delivery (demo)</option>
+      <option>Card payment (demo only)</option>
+    </select>
+    <div id="checkoutTotal" class="checkout-total"></div>
+    <button class="button button-dark" type="submit">Place demo order</button>
+  </form>
+  <p id="orderMessage" class="success-message"></p>
+</section>
+
+<!-- EXPLORE -->
+<section id="explore" class="page-section hidden-section">
+  <div class="page-heading">
+    <p class="eyebrow">LEARN · CREATE · DISCOVER</p>
+    <h1>Explore beyond the <em>lens.</em></h1>
+    <p>Discover photography basics and the places and culture that inspire May'on Films.</p>
+  </div>
+
+  <div class="article-grid">
+    <article class="info-card">
+      <div class="info-art art-one">📷</div>
+      <p class="eyebrow">PHOTOGRAPHY BASICS</p>
+      <h3>Understanding camera types</h3>
+      <p>Compact, instant, film, mirrorless, and DSLR cameras all offer different ways to capture a moment.</p>
+    </article>
+    <article class="info-card">
+      <div class="info-art art-two">☀️</div>
+      <p class="eyebrow">BEGINNER TIPS</p>
+      <h3>Learn to use natural light</h3>
+      <p>Notice where the light comes from, experiment with shadows, and see how lighting changes a photograph.</p>
+    </article>
+    <article class="info-card">
+      <div class="info-art art-three">🌋</div>
+      <p class="eyebrow">PHILIPPINE INSPIRATION</p>
+      <h3>Discover Mayon Volcano</h3>
+      <p>Located in Albay, Bicol, Mayon is known for its striking near-symmetrical cone and surrounding landscapes.</p>
+    </article>
+    <article class="info-card">
+      <div class="info-art art-four">🌺</div>
+      <p class="eyebrow">CULTURE & CRAFT</p>
+      <h3>Inspired by Filipino creativity</h3>
+      <p>Explore local art, nature, weaving traditions, and the creativity of Filipino communities.</p>
+    </article>
+  </div>
+
+  <div class="map-panel">
+    <div>
+      <p class="eyebrow">OUR INSPIRATION</p>
+      <h2>Rooted in the <em>Philippines.</em></h2>
+      <p>May'on Films takes inspiration from Bicol and the Philippines. Our collections celebrate landscapes, nature, and creative heritage.</p>
+      <a href="https://www.google.com/maps/search/Mayon+Volcano+Albay+Philippines" target="_blank" rel="noopener" class="text-link">Explore Mayon Volcano on the map ↗</a>
+    </div>
+    <div class="map-art">🇵🇭<br><span>BICOL · ALBAY</span></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="page-section hidden-section">
+  <div class="page-heading">
+    <p class="eyebrow">THE STORY BEHIND THE NAME</p>
+    <h1>Our story, <em>our perspective.</em></h1>
+    <p>Inspired by the Philippines. Made for your stories.</p>
+  </div>
+
+  <div class="about-content">
+    <div class="about-art">M<br><span>F</span></div>
+    <div>
+      <p class="eyebrow">WHY MAY'ON FILMS?</p>
+      <h2>A name with a <em>story.</em></h2>
+      <p>May'on is inspired by Mayon Volcano, one of the Philippines' most recognizable natural landmarks. The name also plays with the words “May on,” expressing ownership and individuality.</p>
+      <p>Paired with “Films,” the name connects our Filipino inspiration with photography, cameras, and the memories people capture.</p>
+      <h3>Our mission</h3>
+      <p>To make photography more personal and accessible through creative cameras inspired by Filipino culture, art, and nature.</p>
+      <h3>Our vision</h3>
+      <p>To encourage people to explore their creativity and tell their own stories through photography.</p>
+      <h3>Our values</h3>
+      <p>Creativity, accessibility, individuality, and appreciation for Filipino culture.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="page-section hidden-section">
+  <div class="page-heading">
+    <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+    <h1>Let's <em>connect.</em></h1>
+    <p>Questions about a camera or customization? Send us a message.</p>
+  </div>
+
+  <form id="contactForm" class="contact-form">
+    <label for="contactName">Your name</label>
+    <input id="contactName" required placeholder="Your name">
+    <label for="contactEmail">Email address</label>
+    <input id="contactEmail" type="email" required placeholder="you@example.com">
+    <label for="contactSubject">Subject</label>
+    <input id="contactSubject" required placeholder="What is your message about?">
+    <label for="contactMessage">Message</label>
+    <textarea id="contactMessage" required rows="5" placeholder="Write your message..."></textarea>
+    <button type="submit" class="button button-dark">Send message</button>
+  </form>
+  <p id="contactFeedback" class="success-message"></p>
+  <p class="small-note">Demonstration form only. Connect an email service to receive real messages.</p>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div>
+    <a href="#home" class="logo footer-logo">MAY'ON <span>FILMS</span></a>
+    <p>Your Perspective. Your Story.</p>
+    <p class="footer-note">Inspired by the Philippines. Made for your stories.</p>
+  </div>
+  <div class="footer-links">
+    <a href="#shop">Shop</a>
+    <a href="#customize">Customize</a>
+    <a href="#explore">Explore</a>
+    <a href="#about">Our Story</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <small>© 2026 May'on Films. School project demonstration.</small>
+</footer>
 
 </body>
 </html>

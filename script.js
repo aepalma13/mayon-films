@@ -399,4 +399,3 @@ document.getElementById("contactForm").addEventListener("submit",event => {
 updateCartCount();
 updateCustomizer();
 renderProducts();
-
